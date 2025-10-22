@@ -1,0 +1,37 @@
+[project]
+name = "kanibus"
+description = "Advanced Eye Tracking ControlNet System for ComfyUI - Professional eye-tracking with MediaPipe, 6-DOF Kalman filtering, and WAN 2.1/2.2 compatibility"
+version = "1.0.0"
+license = {file = "LICENSE"} 
+# classifiers = [
+#     # For OS-independent nodes (works on all operating systems)
+#     "Operating System :: OS Independent",
+#
+#     # OR for OS-specific nodes, specify the supported systems:
+#     "Operating System :: Microsoft :: Windows",  # Windows specific
+#     "Operating System :: POSIX :: Linux",  # Linux specific
+#     "Operating System :: MacOS",  # macOS specific
+#
+#     # GPU Accelerator support. Pick the ones that are supported by your extension.
+#     "Environment :: GPU :: NVIDIA CUDA",    # NVIDIA CUDA support
+#     "Environment :: GPU :: AMD ROCm",       # AMD ROCm support
+#     "Environment :: GPU :: Intel Arc",      # Intel Arc support
+#     "Environment :: NPU :: Huawei Ascend",  # Huawei Ascend support
+#     "Environment :: GPU :: Apple Metal",    # Apple Metal support
+# ]
+
+dependencies = ["# Kanibus WAN-Compatible Eye-Tracking System Dependencies (2025)", "# =============================================================", "# Updated for T2I-Adapter support and WAN 2.1/2.2 compatibility", "#", "# NOTE: Some packages may have version conflicts. If installation fails, try:", "# pip install --upgrade pip setuptools wheel", "# Then run the requirements install again", "# Core ML/CV Libraries (REQUIRED)", "mediapipe>=0.10.8", "opencv-python>=4.8.1.78", "opencv-contrib-python>=4.8.1.78", "torch>=2.0.0", "torchvision>=0.15.0", "torchaudio>=2.0.0", "# GPU Monitoring & Optimization", "GPUtil>=1.4.0", "psutil>=5.9.0", "# Computer Vision & ML Models", "transformers>=4.35.0", "diffusers>=0.24.0  # For T2I-Adapter support", "ultralytics>=8.0.0", "timm>=0.9.0", "scipy>=1.10.0", "scikit-learn>=1.3.0", "scikit-image>=0.21.0", "# Deep Learning Optimization", "albumentations>=1.3.0", "accelerate>=0.25.0  # For model optimization", "# Data Processing", "numpy>=1.24.0", "pandas>=2.0.0", "pillow>=10.0.0", "imageio>=2.31.0", "imageio-ffmpeg>=0.4.9", "# Performance Optimization", "numba>=0.58.0", "# Utilities", "tqdm>=4.66.0", "pyyaml>=6.0.1", "python-dotenv>=1.0.0", "# Optional but Recommended", "# ========================", "# onnx>=1.15.0  # For ONNX export", "# onnxruntime-gpu>=1.16.0  # For ONNX inference", "# tensorrt>=8.6.0  # For TensorRT optimization (NVIDIA only) - MAY FAIL ON SOME SYSTEMS", "# Development Tools (Optional)", "# ===========================", "# pytest>=7.4.0", "# black>=23.9.0", "# flake8>=6.1.0", "# GPU-Specific (Install based on your hardware)", "# ============================================", "# CUDA 11.8: pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu118", "# CUDA 12.1: pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu121", "# CPU Only: pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cpu"]
+
+[project.urls]
+Repository = "https://github.com/kanibus/kanibus"
+#  Used by Comfy Registry https://registry.comfy.org
+Documentation = "https://github.com/kanibus/kanibus/wiki"
+"Bug Tracker" = "https://github.com/kanibus/kanibus/issues"
+
+[tool.comfy]
+PublisherId = ""
+DisplayName = "kanibus"
+Icon = ""
+includes = [] 
+# "requires-comfyui" = ">=1.0.0"  # ComfyUI version compatibility
+
